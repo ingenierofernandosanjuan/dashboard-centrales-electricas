@@ -1,6 +1,6 @@
 # ⚡ Panorama Global de Generación Eléctrica
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](PEGAR_AQUI_URL_DE_STREAMLIT)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://centrales-electricas-sanjuan.streamlit.app)
 
 Dashboard interactivo construido con Streamlit que presenta los resultados del análisis exploratorio (EDA) del **Global Power Plant Database** del World Resources Institute, con 28 664 centrales eléctricas de todo el mundo.
 
@@ -12,7 +12,7 @@ Este trabajo hace parte de la Tarea 4 del curso Programación para el análisis 
 
 ![Captura del dashboard](captura_dashboard.jpg)
 
-**Dashboard publicado:** PEGAR_AQUI_URL_DE_STREAMLIT
+**Dashboard publicado:** https://centrales-electricas-sanjuan.streamlit.app
 
 ## Hallazgos principales
 
